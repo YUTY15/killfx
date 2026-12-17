@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "killfx",
+	"version": "${version}",
+	"name": "KillFX",
+	"description": "Einstellbare Kill-, Mace- und Totem-Effekte plus Groesse von Totem-Pop, Hand-Items und Boden-Items.",
+	"authors": ["Du"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.killfx.KillFxClient"]
+	},
+	"mixins": ["killfx.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
